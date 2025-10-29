@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 6.2.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95CF0BCD-1B03-488B-820E-AF18DF28AD67}|lab 6.2.2\\lab 6.2.2.vcxproj|C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 6.2.2\\lab 6.2.2\\lab 6.2.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{95CF0BCD-1B03-488B-820E-AF18DF28AD67}|lab 6.2.2\\lab 6.2.2.vcxproj|solutionrelative:lab 6.2.2\\lab 6.2.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab 6.2.2.cpp",
+              "DocumentMoniker": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 6.2.2\\lab 6.2.2\\lab 6.2.2.cpp",
+              "RelativeDocumentMoniker": "lab 6.2.2\\lab 6.2.2.cpp",
+              "ToolTip": "C:\\Users\\LOQ\\Desktop\\\u0410-\u041F\\lab 6.2.2\\lab 6.2.2\\lab 6.2.2.cpp*",
+              "RelativeToolTip": "lab 6.2.2\\lab 6.2.2.cpp*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-29T19:11:44.988Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
